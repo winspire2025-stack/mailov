@@ -1,0 +1,48 @@
+<html>
+
+	<head>
+
+	<title> LinguaGo: Learn. Speak. Go
+	</title>
+
+	</head>
+
+
+	<body style="background-color: pink;">
+<CENTER>
+<h1 style="font-size:100px; color:purple;"> LinguaGo </h1>
+</CENTER>
+
+<CENTER>
+<img src="Captura.JPG" alt="Foto" width= "100">
+</CENTER>
+
+<p style="font-size:50px;">Learn. Speak and GO!</p>
+
+<CENTER>
+<h1> Misión </h1>
+</CENTER>
+<p>Brindar educación en inglés de manera virtual, accesible y motivadora, ayudando a jóvenes
+a desarrollar sus habilidades comunicativas mediante clases dinámicas, acompañamiento
+personalizado y un gran ambiente de aprendizaje.
+
+<CENTER>
+<h1> Visión </h1>
+</CENTER>
+<p>Consolidarse para el 2035 como una plataforma virtual reconocida a nivel mundial por su
+cercanía con los estudiantes y su enfoque práctico del aprendizaje del inglés, convirtiéndose
+en una opción confiable para jóvenes que desean mejorar su nivel del idioma y ampliar sus
+oportunidades académicas y laborales.
+
+<CENTER>
+<h1> Valores </h1>
+</CENTER>
+<p>✓ Compromiso. Acompañar al estudiante durante todo su proceso de aprendizaje.
+<p>✓ Responsabilidad. Cumplir con horarios, contenidos y objetivos académicos.
+<p>✓ Respeto. Valorar el ritmo y las capacidades de cada estudiante.
+<p>✓ Innovación: Utilizar métodos dinámicos y actuales para la enseñanza del inglés.
+<p>✓ Confianza. Crear un ambiente seguro donde el error sea parte del aprendizaje.
+
+	</body>
+
+</html>
